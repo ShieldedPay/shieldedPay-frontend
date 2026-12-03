@@ -171,7 +171,7 @@ export function WalletModal() {
               >
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                    <ShieldCheck className="h-5 w-5" />
+                    <ShieldCheck role="img" aria-label={`${w.name} wallet icon`} className="h-5 w-5" />
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
@@ -183,7 +183,7 @@ export function WalletModal() {
                     <p className="text-xs text-muted-foreground">{w.description}</p>
                   </div>
                 </div>
-                <ExternalLink className="h-4 w-4 text-muted-foreground group-hover:text-foreground transition-colors" />
+                <ExternalLink aria-hidden="true" className="h-4 w-4 text-muted-foreground group-hover:text-foreground transition-colors" />
               </button>
             ))}
           </div>
