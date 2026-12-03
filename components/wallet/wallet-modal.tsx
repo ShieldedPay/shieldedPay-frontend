@@ -126,6 +126,7 @@ export function WalletModal() {
                     size="icon"
                     className="h-6 w-6 ml-2"
                     onClick={handleCopy}
+                    aria-label={copied ? "Wallet address copied" : "Copy wallet address to clipboard"}
                   >
                     {copied ? <Check className="h-3 w-3 text-emerald-500" /> : <Copy className="h-3 w-3" />}
                   </Button>
@@ -143,18 +144,19 @@ export function WalletModal() {
             <div className="flex items-center gap-2">
               <Button
                 variant="outline"
-                className="flex-1 text-destructive hover:bg-destructive/10"
+                className="flex-1 text-destructive hover:bg-destructive/10 hover:text-destructive"
                 onClick={() => {
                   disconnect()
                   toast.info("Wallet disconnected")
                 }}
               >
-                Disconnect Wallet
+                Disconnect
               </Button>
               <Button
                 variant="default"
                 className="flex-1"
                 onClick={() => setIsModalOpen(false)}
+                aria-label="Close wallet modal"
               >
                 Done
               </Button>

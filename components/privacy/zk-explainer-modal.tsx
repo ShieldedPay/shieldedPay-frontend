@@ -154,7 +154,7 @@ export function ZkExplainerModal({ trigger, defaultOpen = false }: ZkExplainerMo
         </Tabs>
 
         <div className="mt-4 flex justify-end">
-          <Button size="sm" onClick={() => setOpen(false)}>
+          <Button size="sm" onClick={() => setOpen(false)} aria-label="Close zero-knowledge explainer modal">
             Got it, thanks
           </Button>
         </div>
