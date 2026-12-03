@@ -7,9 +7,25 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'ShieldedPay - Privacy-First Global Payroll',
+  title: {
+    default: 'ShieldedPay - Privacy-First Global Payroll',
+    template: '%s | ShieldedPay',
+  },
   description: 'Enterprise payroll platform with zero-knowledge compliance and Stellar blockchain settlements',
   generator: 'v0.app',
+  openGraph: {
+    title: 'ShieldedPay - Privacy-First Global Payroll',
+    description:
+      'Enterprise payroll platform with zero-knowledge compliance and Stellar blockchain settlements',
+    type: 'website',
+    siteName: 'ShieldedPay',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'ShieldedPay - Privacy-First Global Payroll',
+    description:
+      'Enterprise payroll platform with zero-knowledge compliance and Stellar blockchain settlements',
+  },
   icons: {
     icon: [
       {
