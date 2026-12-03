@@ -21,7 +21,11 @@ export function WalletConnectButton() {
         onClick={() => setIsModalOpen(true)}
         className="flex items-center gap-2 h-9 px-3 border-primary/30 hover:border-primary/60"
       >
-        <div className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+        <div
+          role="status"
+          aria-label="Wallet connected"
+          className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"
+        />
         <span className="font-mono text-xs font-medium">{truncateAddress(wallet.address)}</span>
         <Badge variant="secondary" className="capitalize text-[10px] h-4 px-1.5 py-0 font-normal">
           {wallet.network}
@@ -36,7 +40,7 @@ export function WalletConnectButton() {
       onClick={() => setIsModalOpen(true)}
       className="flex items-center gap-2 h-9"
     >
-      <Wallet className="h-4 w-4" />
+      <Wallet role="img" aria-label="Stellar wallet icon" className="h-4 w-4" />
       <span>Connect Wallet</span>
     </Button>
   )
