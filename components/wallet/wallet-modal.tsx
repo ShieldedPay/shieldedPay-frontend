@@ -126,6 +126,7 @@ export function WalletModal() {
                     size="icon"
                     className="h-6 w-6 ml-2"
                     onClick={handleCopy}
+                    aria-label="Copy wallet address"
                   >
                     {copied ? <Check className="h-3 w-3 text-emerald-500" /> : <Copy className="h-3 w-3" />}
                   </Button>
